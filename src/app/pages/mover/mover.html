@@ -1,0 +1,17 @@
+<h2>Carrusel de imágenes</h2>
+
+<div class="carousel-container">
+
+  <button class="nav-btn" (click)="prevImage()">⬅️</button>
+
+  <img
+    class="carousel-img"
+    [src]="'https://cdn.thesimpsonsapi.com/500' + personajes[currentImageIndex]?.portrait_path"
+    [alt]="personajes[currentImageIndex]?.name"
+  />
+
+  <button class="nav-btn" (click)="nextImage()">➡️</button>
+
+</div>
+
+<br>

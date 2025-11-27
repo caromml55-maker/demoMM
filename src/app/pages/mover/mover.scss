@@ -1,0 +1,25 @@
+.nav-btn {
+  background: #ffcc00;
+  border: none;
+  padding: 10px 15px;
+  font-size: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.nav-btn:hover {
+  background: #ffaa00;
+}
+.carousel-img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid #444;
+}
+.carousel-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
